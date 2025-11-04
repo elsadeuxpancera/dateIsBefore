@@ -31,7 +31,6 @@ public class Main {
             return false;
          } 
          else if (d1 == d2) {
-            System.out.println("The dates are the same");
             return false;
          } 
          else {
@@ -45,9 +44,9 @@ public class Main {
    }
       
    public static void main(String[] args) {
-      dateIsBefore(6, 3, 9, 20);
-      dateIsBefore(10, 1, 2, 25);
-      dateIsBefore(8, 15, 8, 15);
-      dateIsBefore(8, 15, 8, 16);
+      System.out.println(dateIsBefore(6, 3, 9, 20));
+      System.out.println(dateIsBefore(10, 1, 2, 25));
+      System.out.println(dateIsBefore(8, 15, 8, 15));
+      System.out.println(dateIsBefore(8, 15, 8, 16));
    }
 }
